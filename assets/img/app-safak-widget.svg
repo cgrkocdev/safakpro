@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="a4-bg" x1="96" y1="96" x2="416" y2="416">
+      <stop offset="0%" stop-color="#8b3d22"/>
+      <stop offset="50%" stop-color="#5c2818"/>
+      <stop offset="100%" stop-color="#1a1020"/>
+    </linearGradient>
+    <linearGradient id="a4-widget" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1e3358"/>
+      <stop offset="100%" stop-color="#0c1528"/>
+    </linearGradient>
+    <linearGradient id="a4-gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffe9a8"/>
+      <stop offset="100%" stop-color="#c9923f"/>
+    </linearGradient>
+    <filter id="a4-shadow">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-opacity="0.45"/>
+    </filter>
+    <filter id="a4-glow">
+      <feGaussianBlur stdDeviation="8" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="#060b14"/>
+  <rect x="40" y="40" width="432" height="432" rx="96" fill="url(#a4-bg)" filter="url(#a4-shadow)"/>
+  <rect x="88" y="120" width="336" height="200" rx="36" fill="url(#a4-widget)" stroke="url(#a4-gold)" stroke-width="2" opacity="0.95" filter="url(#a4-shadow)"/>
+  <rect x="108" y="140" width="80" height="12" rx="6" fill="url(#a4-gold)" opacity="0.5"/>
+  <text x="256" y="235" text-anchor="middle" font-family="system-ui,sans-serif" font-size="72" font-weight="800" fill="url(#a4-gold)" filter="url(#a4-glow)">47</text>
+  <text x="256" y="275" text-anchor="middle" font-family="system-ui,sans-serif" font-size="22" font-weight="600" fill="#8fa8c8" letter-spacing="4">ŞAFAK</text>
+  <rect x="148" y="360" width="216" height="48" rx="24" fill="url(#a4-widget)" stroke="url(#a4-gold)" stroke-width="1.5" opacity="0.7"/>
+  <rect x="168" y="376" width="60" height="16" rx="8" fill="url(#a4-gold)" opacity="0.6"/>
+</svg>

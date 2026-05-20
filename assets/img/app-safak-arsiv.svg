@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="a3-bg" x1="96" y1="96" x2="416" y2="416">
+      <stop offset="0%" stop-color="#2a4568"/>
+      <stop offset="100%" stop-color="#0f1a2e"/>
+    </linearGradient>
+    <linearGradient id="a3-folder" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5a8fc4"/>
+      <stop offset="100%" stop-color="#2d5278"/>
+    </linearGradient>
+    <linearGradient id="a3-tab" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f0b87a"/>
+      <stop offset="100%" stop-color="#c96b3a"/>
+    </linearGradient>
+    <filter id="a3-shadow">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-opacity="0.4"/>
+    </filter>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="#060b14"/>
+  <rect x="40" y="40" width="432" height="432" rx="96" fill="url(#a3-bg)" filter="url(#a3-shadow)"/>
+  <g transform="translate(116,140)">
+    <path d="M0 48 L72 48 L96 0 L280 0 L280 300 L0 300 Z" fill="url(#a3-tab)" opacity="0.95" transform="translate(0,0)"/>
+    <rect x="0" y="56" width="280" height="244" rx="16" fill="url(#a3-folder)" filter="url(#a3-shadow)"/>
+    <rect x="24" y="100" width="180" height="10" rx="5" fill="#fff" opacity="0.85"/>
+    <rect x="24" y="130" width="220" height="8" rx="4" fill="#fff" opacity="0.5"/>
+    <rect x="24" y="158" width="160" height="8" rx="4" fill="#fff" opacity="0.35"/>
+    <rect x="24" y="186" width="200" height="8" rx="4" fill="#fff" opacity="0.35"/>
+    <circle cx="220" cy="240" r="36" fill="none" stroke="#f0b87a" stroke-width="6" stroke-dasharray="8 6" opacity="0.8"/>
+    <path d="M208 240 L218 252 L242 224" fill="none" stroke="#f0b87a" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
